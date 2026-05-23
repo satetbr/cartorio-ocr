@@ -1,0 +1,10 @@
+*.pdf
+*.csv
+*.xlsx
+~$*.xlsx
+CSV/
+Modelos/
+main extract OCR.py
+main (PADRAO SAA-90).py
+main (PADRAO A-360).py
+main (PADRAO A-300).py
