@@ -1,4 +1,4 @@
-# Cartório OCR (Padrão SAA-124)
+# Cartório OCR
 
 Projeto em Python para extrair dados de registros civis de nascimento em livros a partir de PDFs escaneados e gerar uma planilha Excel pronta para conferência.
 
